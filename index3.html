@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Valentine</title>
+     <link href="https://fonts.cdnfonts.com/css/dynapuff" rel="stylesheet">
+    <link rel="stylesheet" href="index3.css">
+</head>
+<body>
+    
+    <div class="container">
+         
+         <div class="heading">
+            <h1 class="heading">
+                ANVI'S SLAYS
+            </h1>
+             <button class="finalbtn" onclick="gonext()">FINAL NOTE</button>
+         </div>
+         <div class="nxtbtn">
+           
+         </div>
+    </div>
+     <audio id="bgMusic" src="music.mp3" autoplay loop></audio>
+    <script>
+        
+  function gonext(){
+    window.location.href = "index4.html";
+  }
+// <audio id="bgMusic" src="music.mp3" autoplay loop></audio>
+
+
+let audio = document.getElementById("bgMusic");
+
+// Restore time
+let savedTime = localStorage.getItem("musicTime");
+if (savedTime) {
+  audio.currentTime = savedTime;
+}
+
+// Save time continuously
+setInterval(() => {
+  localStorage.setItem("musicTime", audio.currentTime);
+}, 500);
+
+    </script>
+</body>
+</html>

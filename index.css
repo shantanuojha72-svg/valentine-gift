@@ -1,0 +1,92 @@
+html, body {
+  height: 100vh;
+  margin: 0;
+}
+
+body {
+  background-image: url(heart\ stock.gif);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  /*background-color: #CE223C;*/
+  height: 35rem;
+  width: 45rem;
+  animation: fade 1.5s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes fade{
+  from{opacity: 0;}
+  to {opacity: 1;}
+}
+
+.message {
+  font-size: 3rem;   /* BIGGER TEXT */
+  text-align: center;
+  margin: 5px;
+  font-family: 'DynaPuff', sans-serif;
+  color: #00000;
+}
+
+.message1 {
+  font-size: 2.5rem; /* BIGGER TEXT */
+  text-align: center;
+  margin: 5px;
+  font-family: 'DynaPuff', sans-serif;
+  color: #00000;
+}
+
+.valentine {
+  margin-top: 10px;
+  width: 250px;
+}
+.buttn{
+  /*background-color: #CE223C;*/
+}
+.btn{
+  font-size: 2rem;
+  font-family: 'DynaPuff', sans-serif;
+  padding: 12px 70px;
+  margin: 3rem;
+  border-radius: 2rem;
+
+}
+.btn:hover{
+  font-size: 3rem;
+  font-family: 'DynaPuff', sans-serif;
+  padding: 12px 70px;
+  margin: 3rem;
+  border-radius: 2rem;
+
+}
+@media (max-width: 600px) {
+  html{
+    font-size: 95%;
+  }
+  
+}
+@media (max-width: 570px) {
+  html{
+    font-size: 80%;
+  }
+  
+}
+@media (max-width: 530px) {
+  html{
+    font-size: 70%;
+  }
+  
+}
+@media (max-width: 450px) {
+ html{
+    font-size: 40%;
+
+  }
+  
+   
+}

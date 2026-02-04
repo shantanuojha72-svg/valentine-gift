@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://fonts.cdnfonts.com/css/dynapuff" rel="stylesheet">
+    <link rel="stylesheet" href="index4.css">
+    <title>My Valentine</title>
+</head>
+<body>
+    <div class="container">
+        <div class="mcont">
+
+            <img class="gif" src="jigsaw.gif" alt="">
+        <h2 class="mess">THANK YOU FOR BEING WITH ME WHEN I DID SO WRONG WITH YOU ANUUU. I LOVEE YOUUUU</h2>
+        <h2 class="mess">HAPPY VALENTINE'S DAY MY BUBUUUUU PLEASEEE NEVER LEAVE ME</h2>
+        </div>
+         <audio id="bgMusic" src="music.mp3" autoplay loop></audio>
+    </div>
+    <script>
+       
+
+
+let audio = document.getElementById("bgMusic");
+
+// Restore time
+let savedTime = localStorage.getItem("musicTime");
+if (savedTime) {
+  audio.currentTime = savedTime;
+}
+
+// Save time continuously
+setInterval(() => {
+  localStorage.setItem("musicTime", audio.currentTime);
+}, 500);
+
+    </script>
+</body>
+</html>

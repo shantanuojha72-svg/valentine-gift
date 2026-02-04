@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index2.css">
+    <link href="https://fonts.cdnfonts.com/css/dynapuff" rel="stylesheet">
+    <!-- font for the letter body -->
+    <link rel="stylesheet" href="https://use.typekit.net/fgk1qvv.css">
+    <title>My Valentine</title>
+</head>
+<body>
+    <div class="container">
+        <div class="main">
+        <h1 class="heading">
+            My Anuu
+        </h1>
+        <h3 class="message">
+            Firstly, happy valentines day to you.I am so grateful that you are in my life. I always express my gratitude to God for giving me such a caring, sweet , kind , beautiful and very pure-hearted girlfriend. My father always appreciates me that I made you my life partner. And this is the decision I’m proud of the most. I love you a hell lot and I want to marry you and enjoy life with you. You are the person whose presence gave me a zeal, a courage to excel in my career as there is a lott of difference between me and you. My financial condition is below middle class level and you are a lot wealthy. Before you, I was settled for mediocrity and was satisfied by an enough standard. But now I have got you and now I'm not content with mediocrity. I want to build myself so high that I could give you all the happiness and prosperity. On this valentines day, I APOLOGISE YOU FOR EVERYTHING I HAVE DONE. I am really ashamed of what I have done and I swear to my mother that I will not hurt you. I will always make you feel happy. I will scold you but for your well being, and I request you to come to Delhi. In Delhi we’ll have a lott of fun, there will be unlimited hugs, kiss cuddles and a large number of dates and the memories we’ll create together. Study hard, work hard and come to Delhi to end this long distance. I want you to reach the pinnacle of your life.YOU’RE INDEED AN “I LIKE SHINY THINGS BUT I’LL MARRY YOU WITH PAPER RINGS ” typa girl. Again REALLY REALLY REALLY REALLY SORRY FOR EVERYTHING MY BUBUUUU. I don’t wanna lose you please stay with me always.I SWEAR TO MY MOTHER I WILL NOT REPEAT THE SHIT ONCE AGAIN. Please dont leave me jaaannnn.Lastly, may god give all your pain and upcoming griefs and pain to me and may god remove all that hurt you (if i am one of them then me also), I LOVEEE YOUUUUU SOO MUCHHHH MY ANUUUU.
+        </h3>
+         <div class="button">
+            <button class="btn" onclick="gofor()"><b>FINALLY</b></button>
+       
+        </div>
+    </div>
+     <audio id="bgMusic" src="music.mp3" autoplay loop></audio>
+    <script>
+function gofor(){
+    window.location.href = "index3.html";
+}
+// <audio id="bgMusic" src="music.mp3" autoplay loop></audio>
+
+
+let audio = document.getElementById("bgMusic");
+
+// Restore time
+let savedTime = localStorage.getItem("musicTime");
+if (savedTime) {
+  audio.currentTime = savedTime;
+}
+
+// Save time continuously
+setInterval(() => {
+  localStorage.setItem("musicTime", audio.currentTime);
+}, 500);
+
+    </script>
+</body>
+</html>
